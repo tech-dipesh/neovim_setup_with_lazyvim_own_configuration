@@ -27,7 +27,8 @@
   {
     "context": "Editor && vim_mode == normal",
     "bindings": {
-      "ctrl-r": "projects::OpenRecent"
+      "ctrl-r": "projects::OpenRecent",
+      "space r": "vim::ToggleRegistersView"
     }
   },
   {
@@ -96,11 +97,11 @@
     }
   },
   {
-      "context": "Editor",
-      "bindings": {
-        "ctrl-alt-r": "editor::Redo"
-      }
-    },
+    "context": "Editor",
+    "bindings": {
+      "ctrl-alt-r": "editor::Redo"
+    }
+  },
   {
     "context": "Editor",
     "bindings": {
@@ -131,53 +132,58 @@
     }
   },
   // For the Collapse Expan
+
+  // For the Collapse Expand
   {
-     "context": "Workspace",
-     "bindings": {
-       "alt-shift-x": "project_panel::CollapseAllEntries"
-     }
-   },
-   {
-     "context": "ProjectPanel && not_editing",
-     "bindings": {
-       "alt-shift-x": "project_panel::ExpandAllEntries"
-     }
-   },
-   {
-     "bindings": {
-       "f2": "terminal::RenameTerminal"
-     }
-   },
-   // For Rename Terminal:
-   {
-   "context": "ProjectPanel",
-   "bindings": {
-     "f2": "project_panel::Rename"
-   }
-   },
+    "context": "ProjectPanel || VimControl",
+    "bindings": {
+      "alt-shift-x": "project_panel::CollapseAllEntries",
+      "ctrl-alt-shift-x": "project_panel::ExpandAllEntries"
+    }
+  },
+  {
+    "bindings": {
+      "f2": "terminal::RenameTerminal"
+    }
+  },
+  // For Rename Terminal:
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "f2": "project_panel::Rename"
+    }
+  },
 
-   {
-     "context": "Editor && vim_mode == normal",
-     "bindings": {
-       "f2": [
-         "workspace::ToggleExpandItem",
-         "project_panel::Rename"
-       ]
-     }
-   },
+  {
+    "context": "Editor && vim_mode == normal",
+    "bindings": {
+      "f2": [
+        "workspace::ToggleExpandItem",
+        "project_panel::Rename"
+      ]
+    }
+  },
 
-   // Keyword Shortcut:
-    {
-       "context": "Workspace",
-       "bindings": {
-         "ctrl-shift-e": "pane::RevealInProjectPanel"
-       }
-     },
-     {
-       "context": "ProjectPanel && not_editing",
-       "bindings": {
-         "ctrl-shift-e": "workspace::ToggleRightDock"
-       }
-     }
-
+  // Keyword Shortcut:
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-shift-e": "pane::RevealInProjectPanel"
+    }
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "ctrl-shift-e": "workspace::ToggleRightDock"
+    }
+  },
+  // Preview File:
+  {
+    "context": "Editor",
+    "bindings": {
+      "cmd-alt-p": "workspace::OpenWithSystem",
+      // Split Right Side:
+      "ctrl-shift-right": "pane::SplitRight"
+    }
+  },
 ]

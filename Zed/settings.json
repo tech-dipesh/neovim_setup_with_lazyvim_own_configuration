@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "diff_view_style": "split",
   "git_panel": {
     "dock": "left"
   },
@@ -17,6 +18,21 @@
     "java": false
   },
 "lsp": {
+      "vtsls": {
+         "settings": {
+            "typescript": {
+               "updateImportsOnFileMove": {
+                  "enabled": "always"
+               }
+            },
+            "javascript": {
+               "updateImportsOnFileMove": {
+                  "enabled": "always"
+               }
+            }
+         },
+         "enable_lsp_tasks": true
+      },
       "jdtls": {
         "settings": {
           "java_home": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.11.10-hotspot",
@@ -41,9 +57,13 @@
   "cli_default_open_behavior": "existing_window",
   "terminal": {
     "shell": {
+      // "with_arguments": {
       "program": "C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe",
+      // "program": "bash",
+      // "args": ["-l"]
+      // },
     },
-
+    "max_scroll_history_lines": 10000
   },
   "disable_ai": true,
   "session": {
@@ -53,7 +73,8 @@
   "base_keymap": "VSCode",
   "relative_line_numbers": "enabled",
   "vim": {
-    "toggle_relative_line_numbers": true
+    "toggle_relative_line_numbers": true,
+    "use_system_clipboard": "always"
   },
   "status_bar": {
     "experimental.show": true,
@@ -102,6 +123,10 @@
     "button": false,
     "show_diagnostics": "all",
     "git_status_indicator": true
+  },
+  // Showing which is typing:
+  "which_key": {
+    "enabled": true
   },
 
   // HIde a Tab Header Label Terminal:
