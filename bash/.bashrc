@@ -65,6 +65,8 @@ alias push="git push"
 alias gr="git restore"
 alias grs="git reset --soft HEAD~1"
 alias gaaa="git ls-files --others --exclude-standard | xargs git add"
+alias add="git add ."
+alias gaa="git add --all"
 ga() { git add "$@"; }
 gc() { git commit -m "$1"; }
 
